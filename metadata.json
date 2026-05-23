@@ -1,0 +1,6 @@
+{
+  "name": "FocusForge",
+  "description": "Become distraction-free, forge deep work blocks, and curb the infinite scroll. Styled with Outskill brand typography & colors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

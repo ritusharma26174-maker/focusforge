@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusForge</string>
+    <string name="accessibility_service_name">FocusForge App Blocker Service</string>
+    <string name="accessibility_service_description">Used to detect and block distracting applications when focus mode is active.</string>
+</resources>
